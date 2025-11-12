@@ -1,0 +1,21 @@
+.ice-cream {
+  width: 550px;
+  border-radius: 20px;
+  border: 1px solid gray;
+}
+
+.img-wrapper {
+  flex-grow: 1;
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.img-wrapper img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+}
