@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Gelato from "./Gelato";
+import Sidebar from "./Sidebar";
 import axios from "axios";
 // import data from "../fakeData";
 
@@ -20,6 +21,9 @@ function Menu() {
 
   // Stato di errore
   const [isError, setIsError] = useState(false);
+
+  // Stato per la sidebar
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   // Categorie dei prodotti per i bottoni
   const categorie = [];
@@ -67,11 +71,24 @@ function Menu() {
     getData();
   }, []);
 
+  // Aggiunta nuovo gelato
+  const aggiungiGelato = (nuovoGelato) => {
+    setProdotti((prevProdotti) => [...prevProdotti, nuovoGelato]);
+  };
+
   return (
     <>
     { }
       <section >
-        <h3 >Il nostro menu</h3>
+        <div className="d-flex justify-content-between align-items-center mb-3">
+          <h3 >Il nostro menu</h3>
+          <button 
+            className="btn btn-success"
+            onClick={() => setIsSidebarOpen(true)}
+          >
+            + Aggiungi Gelato
+          </button>
+        </div>
 
         <nav className="d-flex gap-3">
           {categorie.map((categoria, index) => {
@@ -111,6 +128,13 @@ function Menu() {
           </section>
         )}
       </section>
+
+      {/* Sidebar per aggiungere nuovi gelati */}
+      <Sidebar 
+        isOpen={isSidebarOpen}
+        onClose={() => setIsSidebarOpen(false)}
+        onAddGelato={aggiungiGelato}
+      />
     </>
   );
 };
