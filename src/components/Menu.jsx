@@ -73,7 +73,7 @@ function Menu() {
 
   // Aggiunta nuovo gelato
   const aggiungiGelato = (nuovoGelato) => {
-    setProdotti((prevProdotti) => [...prevProdotti, nuovoGelato]);
+    setProdotti([...prodotti, nuovoGelato]);
   };
 
   return (
