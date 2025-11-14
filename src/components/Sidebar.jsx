@@ -60,7 +60,7 @@ function Sidebar({ isOpen, onClose, onAddGelato }) {
         </div>
 
         <form onSubmit={handleSubmit} className="sidebar-form">
-          <div className="mb-3 d-flex flex-column flex-start">
+          <div className="mb-3 d-flex flex-column align-items-start">
             <label htmlFor="nome" className="form-label text-left">
               Nome
             </label>
@@ -75,7 +75,7 @@ function Sidebar({ isOpen, onClose, onAddGelato }) {
             />
           </div>
 
-          <div className="mb-3 d-flex flex-column flex-start">
+          <div className="mb-3 d-flex flex-column align-items-start">
             <label htmlFor="img" className="form-label text-left">
               URL Immagine
             </label>
@@ -90,7 +90,7 @@ function Sidebar({ isOpen, onClose, onAddGelato }) {
             />
           </div>
 
-          <div className="mb-3 d-flex flex-column flex-start">
+          <div className="mb-3 d-flex flex-column align-items-start">
             <label htmlFor="descrizione" className="form-label text-left">
               Descrizione
             </label>
@@ -105,7 +105,7 @@ function Sidebar({ isOpen, onClose, onAddGelato }) {
             ></textarea>
           </div>
 
-          <div className="mb-3 d-flex flex-column flex-start">
+          <div className="mb-3 d-flex flex-column align-items-start">
             <label htmlFor="prezzo" className="form-label text-left">
               Prezzo
             </label>
@@ -121,7 +121,7 @@ function Sidebar({ isOpen, onClose, onAddGelato }) {
             />
           </div>
 
-          <div className="mb-3 d-flex flex-column flex-start">
+          <div className="mb-3 d-flex flex-column align-items-start">
             <label htmlFor="categoria" className="form-label text-left">
               Categoria
             </label>
